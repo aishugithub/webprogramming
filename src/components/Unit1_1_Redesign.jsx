@@ -1751,15 +1751,16 @@ export default function Unit1_1({ student }) {
   // completed: a Set-like array of stage indices the student has
   // already finished — drives the checkmarks in JourneyPath and
   // lets the student click backward to revisit a completed stage.
-  const [completed, setCompleted] = useState([]);
+const [completed, setCompleted] = useState(new Set());
 
-  // Advances from `stageIdx` to `stageIdx+1`, marking `stageIdx` as
-  // completed first. Called as the `onDone` prop of every stage.
-  function advanceFrom(stageIdx) {
-    setCompleted(c => c.includes(stageIdx) ? c : [...c, stageIdx]);
-    setStage(stageIdx + 1);
-  }
-
+function advanceFrom(stageIdx) {
+  setCompleted(c => {
+    const next = new Set(c);
+    next.add(stageIdx);
+    return next;
+  });
+  setStage(stageIdx + 1);
+}
   // Renders whichever stage component matches the current `stage`
   // index, each wired to call advanceFrom(<its own index>) on completion.
   function renderStage() {
