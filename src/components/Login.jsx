@@ -22,7 +22,7 @@ import { useState } from 'react'
 // Deploy -> New deployment -> Web app (see Step 15 of the deployment
 // guide). Until replaced, login attempts will fail with "Cannot reach
 // server" because this placeholder isn't a real endpoint.
-const GAS_URL = 'https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnREkCtoGZR32UCicm5gUqFIgaiiiza515Q6FakKfPqe5bj7M5wf-6jvGICG-gHlJiCO3SBDfclb6MuzmqWjlgb1xle-hxeowhB7sul8cMG3WUJiXZotPO3HAJjqHqcl8rv8X12NWw65p_qp275fdmo4dRpiv7dTfgcX0m7-beN72ai1u15IK2MOufAfqPH1CMfycvM8IuIxlfsdDFAQRLy9on9dFoq28wQ0km7Bek1tJFvR3HM0RNLpARESfRw7JNiapsq9f51vadloWmsz8sFBe0fbAA&lib=MktThWCdElJ_tol6chNXYJfoPG-HICa5u'
+const GAS_URL = 'https://script.google.com/macros/s/AKfycbwyxdmk7WNAeRgvbEJDMwblXSjdjMYJ2d9JBlMEQ6tiG8A5hLz-crmCVVNlKIDhsEjf/exec'
 
 // Centralized color palette for this screen. Keeping colors in one
 // object (rather than scattered hex codes everywhere) makes it easy
